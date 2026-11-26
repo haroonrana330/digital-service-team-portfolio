@@ -9,7 +9,6 @@ const projects = [
       'A modern, responsive restaurant website featuring menu items, restaurant information and contact details.',
     tags: ['React', 'CSS', 'Responsive Design'],
     link: 'https://spice-garden-restaurant-theta.vercel.app/',
-    button: 'View Live Website',
   },
   {
     number: '02',
@@ -19,7 +18,6 @@ const projects = [
       'A stylish online clothing store with product cards, shopping cart, checkout form and order confirmation demo.',
     tags: ['React', 'E-commerce UI', 'CSS'],
     link: 'https://stylehub-clothing-store-pearl.vercel.app/',
-    button: 'View Live Website',
   },
   {
     number: '03',
@@ -29,7 +27,6 @@ const projects = [
       'An interactive business dashboard with revenue charts, sales analytics, category filters and product insights.',
     tags: ['React', 'Recharts', 'Data Visualization'],
     link: 'https://insight-pro-dashboard.vercel.app/',
-    button: 'View Live Website',
   },
 ];
 
@@ -61,6 +58,9 @@ const services = [
 ];
 
 function App() {
+  const whatsappLink =
+    'https://wa.me/923042201841?text=Hello%20Digital%20Service%20Team%2C%20I%20am%20interested%20in%20your%20digital%20services.';
+
   return (
     <div className="website">
       <header className="navbar">
@@ -118,9 +118,11 @@ function App() {
                 <span>✦ DIGITAL SOLUTIONS</span>
                 <span className="visual-live">● ONLINE</span>
               </div>
+
               <div className="visual-symbol">D.</div>
               <h3>Build. Grow. Succeed.</h3>
               <p>Turning ideas into digital experiences.</p>
+
               <div className="visual-bars">
                 <span></span>
                 <span></span>
@@ -154,10 +156,12 @@ function App() {
             <strong>03</strong>
             <span>Portfolio Projects</span>
           </div>
+
           <div>
             <strong>04</strong>
             <span>Digital Services</span>
           </div>
+
           <div>
             <strong>100%</strong>
             <span>Commitment</span>
@@ -177,6 +181,7 @@ function App() {
               presence. We combine modern web technologies with
               thoughtful design to create useful digital experiences.
             </p>
+
             <p>
               From business websites to online stores and analytics
               dashboards, our goal is to deliver practical solutions
@@ -221,11 +226,13 @@ function App() {
               <article className="project-card" key={project.number}>
                 <div className={`project-preview preview-${project.number}`}>
                   <span className="project-number">{project.number}</span>
+
                   <div className="preview-content">
                     <span>FEATURED PROJECT</span>
                     <strong>{project.name}</strong>
                     <small>{project.type}</small>
                   </div>
+
                   <span className="preview-decoration">✦</span>
                 </div>
 
@@ -246,7 +253,7 @@ function App() {
                     rel="noreferrer"
                     className="project-link"
                   >
-                    {project.button} ↗
+                    View Live Website ↗
                   </a>
                 </div>
               </article>
@@ -279,22 +286,25 @@ function App() {
         <section className="contact section" id="contact">
           <div className="contact-box">
             <span className="eyebrow">LET'S WORK TOGETHER</span>
+
             <h2>Have a Project in Mind?</h2>
+
             <p>
               Tell us about your business and what you want to build.
               Let's discuss how we can help.
             </p>
+
             <a
-              href="https://github.com/haroonrana330"
+              href={whatsappLink}
               target="_blank"
               rel="noreferrer"
               className="btn btn-primary"
             >
-              Connect With Us on GitHub ↗
+              Chat With Us on WhatsApp ↗
             </a>
+
             <small>
-              Contact details and WhatsApp enquiry options can be added
-              before the website goes public.
+              We would love to discuss your next project.
             </small>
           </div>
         </section>
@@ -304,7 +314,11 @@ function App() {
         <a href="#home" className="logo">
           DIGITAL<span>TEAM.</span>
         </a>
-        <p>Building useful digital experiences for growing businesses.</p>
+
+        <p>
+          Building useful digital experiences for growing businesses.
+        </p>
+
         <span>
           © {new Date().getFullYear()} Digital Service Team. All rights reserved.
         </span>
